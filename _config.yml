@@ -35,3 +35,7 @@ exclude:
   - README.md
   - templates
   - .gitignore
+
+# Published to the site root so GitHub Pages serves the tree verbatim.
+include:
+  - .nojekyll
