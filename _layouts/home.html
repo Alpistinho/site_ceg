@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{%- assign per_page = site.posts_per_page | default: 7 -%}
+{%- if page.paginator -%}
+  {%- assign posts = page.paginator.posts -%}
+  {%- assign current = page.paginator.page -%}
+  {%- assign total = page.paginator.total_pages -%}
+{%- else -%}
+  {%- assign posts = site.posts | sort: 'date' | reverse | slice: 0, per_page -%}
+  {%- assign current = 1 -%}
+  {%- assign total = site.posts.size | plus: per_page | minus: 1 | divided_by: per_page -%}
+{%- endif -%}
+<main class="wrap kt-clear" id="inner-wrap" role="main">
+  <div class="content-area" id="primary">
+    <div class="content-container site-container">
+      <div class="site-main" id="main">
+        {% include post-list.html posts=posts %}
+        {% include pagination.html current=current total=total %}
+      </div>
+    </div>
+  </div>
+</main>

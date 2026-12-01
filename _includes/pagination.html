@@ -1,0 +1,30 @@
+{% comment %}
+  Navegação numerada dos posts (mesmo markup do tema Kadence).
+  Parâmetros: current (página atual), total (total de páginas)
+  Uso: {% include pagination.html current=paginator.page total=paginator.total_pages %}
+{% endcomment %}
+{%- if include.total > 1 %}
+<nav aria-label="Navegação da Página" class="navigation pagination">
+  <h2 class="screen-reader-text">Navegação da Página</h2>
+  <div class="nav-links">
+    {%- for number in (1..include.total) %}
+      {%- if number == include.current %}
+        <span aria-current="page" class="page-numbers current">{{ number }}</span>
+      {%- else %}
+        {%- if number == 1 %}
+          <a class="page-numbers" href="{{ '/' | relative_link }}">{{ number }}</a>
+        {%- else %}
+          <a class="page-numbers" href="{{ '/page/' | append: number | append: '/' | relative_link }}">{{ number }}</a>
+        {%- endif %}
+      {%- endif %}
+    {%- endfor %}
+    {%- if include.current < include.total %}
+      {%- assign next_page = include.current | plus: 1 %}
+      <a class="next page-numbers" href="{{ '/page/' | append: next_page | append: '/' | relative_link }}">
+        <span class="screen-reader-text">Página Seguinte</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    {%- endif %}
+  </div>
+</nav>
+{%- endif %}

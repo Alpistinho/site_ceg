@@ -1,0 +1,22 @@
+{% comment %}
+  Grade de imagens estática (substitui as galerias JS do WordPress).
+
+  Parâmetros:
+    page    chave do arquivo em _data/galleries/ (normalmente o slug da página)
+    index   posição da galeria dentro do arquivo (0, 1, ...)
+
+  Uso: {% include gallery.html page="fotos" index=0 %}
+{% endcomment %}
+{%- assign gallery = site.data.galleries[include.page][include.index] -%}
+<ul class="ceg-gallery">
+{%- for item in gallery.images %}
+  <li>
+    <figure>
+      <a href="{{ item.image }}"><img src="{{ item.thumb }}" alt="{{ item.alt | default: item.caption }}" loading="lazy"></a>
+      {%- if item.caption %}
+      <figcaption>{{ item.caption }}</figcaption>
+      {%- endif %}
+    </figure>
+  </li>
+{%- endfor %}
+</ul>

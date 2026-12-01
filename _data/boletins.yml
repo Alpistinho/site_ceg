@@ -1,0 +1,971 @@
+# Gerado por tools/import_wordpress.py — não edite à mão.
+- year: '2025'
+  issues:
+  - label: Janeiro
+    url: /assets/files/bol_antigos/boletins/impressao/boletim-2025-01.pdf
+    external: false
+  - label: Fevereiro
+    url: /assets/files/bol_antigos/boletins/impressao/boletim-2025-02.pdf
+    external: false
+  - label: Março
+    url: /assets/files/bol_antigos/boletins/impressao/boletim-2025-03.pdf
+    external: false
+  - label: Abril
+    url: /assets/files/bol_antigos/boletins/impressao/boletim-2025-04.pdf
+    external: false
+  - label: Maio
+    url: /assets/files/bol_antigos/boletins/impressao/boletim-2025-05.pdf
+    external: false
+  - label: Junho
+    url: /assets/files/bol_antigos/boletins/impressao/boletim-2025-06.pdf
+    external: false
+  - label: Julho
+    url: /assets/files/bol_antigos/boletins/impressao/boletim-2025-07.pdf
+    external: false
+  - label: Agosto
+    url: /assets/files/bol_antigos/boletins/impressao/boletim-2025-08.pdf
+    external: false
+  - label: Setembro
+    url: /assets/files/bol_antigos/boletins/impressao/boletim-2025-09.pdf
+    external: false
+- year: '2015'
+  issues:
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2015-05.pdf
+    external: true
+- year: '2011'
+  issues:
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2011-02.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2011-04.pdf
+    external: true
+- year: '2010'
+  issues:
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2010-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2010-04.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2010-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2010-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2010-08.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2010-10.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2010-12.pdf
+    external: true
+- year: '2009'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2009-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2009-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2009-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2009-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2009-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2009-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2009-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2009-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2009-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2009-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2009-11.pdf
+    external: true
+- year: '2008'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2008-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2008-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2008-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2008-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2008-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2008-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2008-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2008-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2008-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2008-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2008-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2008-12.pdf
+    external: true
+- year: '2007'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2007-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2007-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2007-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2007-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2007-05.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2007-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2007-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2007-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2007-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2007-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2007-12.pdf
+    external: true
+- year: '2006'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2006-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2006-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2006-03.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2006-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2006-08.pdf
+    external: true
+- year: '2005'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-2005-01.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2005-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2005-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2005-05.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-2005-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2005-08.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2005-10.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2005-12.pdf
+    external: true
+- year: '2004'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-2004-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-2004-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2004-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2004-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2004-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2004-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2004-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-2004-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-2004-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2004-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2004-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-2004-12.pdf
+    external: true
+- year: '2003'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2003-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2003-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2003-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2003-04.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2003-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-2003-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-2003-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2003-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2003-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2003-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2003-12.pdf
+    external: true
+- year: '2002'
+  issues:
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2002-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2002-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2002-05.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2002-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2002-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2002-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2002-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2002-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2002-12.pdf
+    external: true
+- year: '2001'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2001-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2001-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-2001-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2001-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-2001-05.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2001-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2001-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2001-09.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2001-12.pdf
+    external: true
+- year: '2000'
+  issues:
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2000-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2000-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2000-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2000-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2000-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-2000-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2000-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2000-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2000-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2000-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/impressao/boletim-2000-12.pdf
+    external: true
+- year: '1999'
+  issues:
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1999-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1999-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1999-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1999-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1999-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1999-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1999-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1999-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1999-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1999-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1999-12.pdf
+    external: true
+- year: '1998'
+  issues:
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1998-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1998-09.pdf
+    external: true
+- year: '1990'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1990-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1990-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1990-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1990-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1990-05.pdf
+    external: true
+- year: '1989'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1989-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1989-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1989-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1989-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1989-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1989-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1989-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1989-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1989-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1989-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1989-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1989-12.pdf
+    external: true
+- year: '1988'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1988-01.pdf
+    external: true
+  - label: Fev/Mar
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1988-02-03.pdf
+    external: true
+  - label: Abr/Mai
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1988-04-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1988-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1988-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1988-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1988-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1988-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1988-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1988-12.pdf
+    external: true
+- year: '1987'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1987-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1987-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1987-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1987-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1987-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1987-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1987-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1987-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1987-09.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1987-11.pdf
+    external: true
+- year: '1986'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1986-01.pdf
+    external: true
+- year: '1985'
+  issues:
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1985-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1985-06.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1985-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1985-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1985-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1985-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1985-12.pdf
+    external: true
+- year: '1984'
+  issues:
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1984-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1984-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1984-08.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1984-10.pdf
+    external: true
+  - label: Nov/Dez
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1984-11-12.pdf
+    external: true
+- year: '1983'
+  issues:
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1983-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1983-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1983-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1983-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1983-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1983-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1983-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1983-09.pdf
+    external: true
+- year: '1982'
+  issues:
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1982-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1982-08.pdf
+    external: true
+- year: '1975'
+  issues:
+  - label: Jan/Fev/Mar
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1975-01-02-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1975-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1975-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1975-06.pdf
+    external: true
+  - label: Jul/Ago/Set
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1975-07-08-09.pdf
+    external: true
+  - label: Out/Nov/Dez
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1975-10-11-12.pdf
+    external: true
+- year: '1973'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1973-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1973-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1973-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1973-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1973-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1973-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1973-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1973-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1973-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1973-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1973-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1973-12.pdf
+    external: true
+- year: '1972'
+  issues:
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1972-09.pdf
+    external: true
+- year: '1969'
+  issues:
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1969-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1969-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1969-05.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1969-08.pdf
+    external: true
+- year: '1968'
+  issues:
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1968-03.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1968-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1968-06.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1968-08.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1968-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1968-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1968-12.pdf
+    external: true
+- year: '1967'
+  issues:
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1967-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1967-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1967-12.pdf
+    external: true
+- year: '1966'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1966-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1966-02.pdf
+    external: true
+- year: '1965'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1965-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1965-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1965-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1965-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1965-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1965-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1965-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1965-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1965-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1965-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1965-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1965-12.pdf
+    external: true
+- year: '1964'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1964-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1964-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1964-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1964-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1964-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1964-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1964-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1964-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1964-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1964-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1964-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1964-12.pdf
+    external: true
+- year: '1963'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1963-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1963-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1963-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1963-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1963-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1963-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1963-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1963-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1963-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1963-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1963-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1963-12.pdf
+    external: true
+- year: '1962'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1962-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1962-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1962-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1962-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1962-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1962-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1962-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1962-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1962-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1962-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1962-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1962-12.pdf
+    external: true
+- year: '1961'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1961-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1961-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1961-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1961-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1961-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1961-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1961-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1961-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1961-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1961-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1961-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1961-12.pdf
+    external: true
+- year: '1960'
+  issues:
+  - label: Janeiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1960-01.pdf
+    external: true
+  - label: Fevereiro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1960-02.pdf
+    external: true
+  - label: Março
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1960-03.pdf
+    external: true
+  - label: Abril
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1960-04.pdf
+    external: true
+  - label: Maio
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1960-05.pdf
+    external: true
+  - label: Junho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1960-06.pdf
+    external: true
+  - label: Julho
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1960-07.pdf
+    external: true
+  - label: Agosto
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1960-08.pdf
+    external: true
+  - label: Setembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1960-09.pdf
+    external: true
+  - label: Outubro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1960-10.pdf
+    external: true
+  - label: Novembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1960-11.pdf
+    external: true
+  - label: Dezembro
+    url: https://guanabara.org.br/bol_antigos/boletins/pdf/boletim-1960-12.pdf
+    external: true

@@ -1,0 +1,14 @@
+{% comment %}
+  Lista de categorias do post.
+  Parâmetro: item (um post ou uma página com `categories`).
+{% endcomment %}
+{%- assign entry = include.item -%}
+<div class="entry-taxonomies">
+  <span class="category-links term-links category-style-normal">
+    {%- for cat in entry.categories -%}
+      {%- assign cat_url = '/category/' | append: cat | append: '/' -%}
+      <a class="category-link-{{ cat }}" href="{{ cat_url | relative_link }}" rel="tag">{{ site.data.categories[cat] | default: cat }}</a>
+      {%- unless forloop.last %}<span class="cat-sep"> | </span>{% endunless -%}
+    {%- endfor -%}
+  </span>
+</div>

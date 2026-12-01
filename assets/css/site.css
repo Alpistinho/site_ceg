@@ -1,0 +1,160 @@
+/* ---------------------------------------------------------------------------
+   Project additions on top of the Kadence theme CSS.
+   --------------------------------------------------------------------------- */
+
+/* Images inside post/page content never overflow the content column. */
+.entry-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+.entry-content iframe {
+  max-width: 100%;
+  border: 0;
+}
+
+/* Galleries converted from the WordPress/NextGEN/Photo Gallery plugins. */
+.ceg-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 1.5rem 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.ceg-gallery li {
+  margin: 0;
+  list-style: none;
+}
+
+.ceg-gallery figure {
+  margin: 0;
+}
+
+.ceg-gallery figcaption {
+  padding: 0.35em 0.15em 0;
+  color: var(--global-palette5, #4a5568);
+  font-size: 0.78em;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.ceg-gallery a {
+  display: block;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--global-palette7, #edf2f7);
+  aspect-ratio: 4 / 3;
+}
+
+.ceg-gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.2s ease-in-out;
+}
+
+.ceg-gallery a:hover img {
+  transform: scale(1.03);
+}
+
+/* Classic WordPress [gallery] shortcode markup. */
+.entry-content .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 1.5rem 0 2rem;
+}
+
+.entry-content .gallery .gallery-item {
+  margin: 0;
+  width: auto;
+}
+
+.entry-content .gallery .gallery-icon img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 0 !important;
+}
+
+/* Category separator used in the post meta line. */
+.cat-sep {
+  color: var(--global-palette6, #718096);
+}
+
+/* Responsive tables (associe-se etc.). */
+.table-wrap {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+}
+
+.entry-content table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.entry-content th,
+.entry-content td {
+  border: 1px solid var(--global-palette7, #edf2f7);
+  padding: 0.5em 0.75em;
+  text-align: left;
+}
+
+/* Boletins: the original page used a JS flip-book plugin; here each issue is
+   a plain link to a PDF. */
+.boletim-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.boletim-link {
+  display: inline-block;
+  padding: 7px 14px;
+  border: 1px solid var(--global-palette7, #edf2f7);
+  border-radius: 4px;
+  background: var(--global-palette8, #f7fafc);
+  color: var(--global-palette3, #1a202c);
+  text-decoration: none;
+  font-size: 0.95em;
+}
+
+.boletim-link:hover {
+  background: var(--global-palette1, #2b6cb0);
+  border-color: var(--global-palette1, #2b6cb0);
+  color: #fff;
+}
+
+.boletim-link--external::after {
+  content: " ↗";
+  font-size: 0.85em;
+}
+
+/* Embedded maps/calendars. */
+.ceg-embed {
+  margin: 1.5rem 0;
+  max-width: 100%;
+}
+
+.ceg-embed iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  border: 0;
+}
+
+/* Footer/nav minor fixes. */
+.site-title {
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .ceg-gallery,
+  .entry-content .gallery {
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  }
+}

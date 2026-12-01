@@ -1,0 +1,15 @@
+# Dados da sede, reutilizáveis em qualquer página ou include.
+nome: Centro Excursionista Guanabara
+endereco:
+  - Rua Washington Luiz, 9 — Cobertura
+  - Lapa
+  - Rio de Janeiro – RJ
+  - CEP 20230-900
+reunioes:
+  dia: quinta-feira
+  horario: "19h"
+email: ceguanabara@gmail.com
+mapa:
+  link: https://goo.gl/maps/HFqwo
+  embed: >-
+    https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3675.0206709285385!2d-43.18656420000001!3d-22.9126084!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997f6fd40f1205%3A0x9f2f36416eeb297b!2sR.+Washignton+Lu%C3%ADs%2C+9+-+Centro%2C+Rio+de+Janeiro+-+RJ!5e0!3m2!1spt-BR!2sbr!4v1424026754957

@@ -1,0 +1,34 @@
+---
+layout: default
+---
+{%- comment -%}
+  Arquivo de posts (categoria ou autor). Os layouts `category` e `author`
+  herdam deste e só informam `category_slug` / `author_slug` no front matter.
+{%- endcomment -%}
+{%- if page.category_slug -%}
+  {%- assign posts = site.categories[page.category_slug] | sort: 'date' | reverse -%}
+  {%- assign empty_message = 'Nenhum post nesta categoria.' -%}
+{%- else -%}
+  {%- assign posts = site.posts | where: 'author_slug', page.author_slug | sort: 'date' | reverse -%}
+  {%- assign empty_message = 'Nenhum post deste autor.' -%}
+{%- endif -%}
+<main class="wrap kt-clear" id="inner-wrap" role="main">
+  <section class="entry-hero post-archive-hero-section entry-hero-layout-standard">
+    <div class="entry-hero-container-inner">
+      <div class="hero-section-overlay"></div>
+      <div class="hero-container site-container">
+        <header class="entry-header post-archive-title title-align-inherit title-tablet-align-inherit title-mobile-align-inherit">
+          <h1 class="page-title archive-title">{{ page.title }}</h1>
+        </header>
+      </div>
+    </div>
+  </section>
+
+  <div class="content-area" id="primary">
+    <div class="content-container site-container">
+      <div class="site-main" id="main">
+        {% include post-list.html posts=posts empty=empty_message %}
+      </div>
+    </div>
+  </div>
+</main>

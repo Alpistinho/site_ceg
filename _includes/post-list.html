@@ -1,0 +1,15 @@
+{% comment %}
+  Grade de cards usada pela home e pelos arquivos de categoria/autor.
+  Parâmetros:
+    posts   lista de posts
+    empty   (opcional) mensagem quando a lista está vazia
+{% endcomment %}
+<ul class="content-wrap kadence-posts-list grid-cols post-archive grid-sm-col-2 grid-lg-col-3 item-image-style-above" id="archive-container">
+  {%- for post in include.posts %}
+  {% include post-card.html post=post %}
+  {%- else %}
+  {%- if include.empty %}
+  <li class="entry-list-item"><p>{{ include.empty }}</p></li>
+  {%- endif %}
+  {%- endfor %}
+</ul>

@@ -1,0 +1,19 @@
+{% comment %}
+  Iframe incorporado, responsivo.
+
+  Parâmetros:
+    src      URL do conteúdo (obrigatório)
+    title    título acessível (padrão: "Conteúdo incorporado")
+    height   altura em pixels (padrão: 450)
+
+  Uso:
+    {% include embed.html src="https://www.google.com/maps/embed?..." title="Mapa da sede" %}
+{% endcomment %}
+<div class="ceg-embed">
+  <iframe
+    src="{{ include.src }}"
+    title="{{ include.title | default: 'Conteúdo incorporado' }}"
+    height="{{ include.height | default: 450 }}"
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>

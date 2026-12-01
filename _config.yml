@@ -1,0 +1,37 @@
+title: CEG
+tagline: Compareça às nossas reuniões todas as quintas-feiras, a partir das 19h
+description: >-
+  Centro Excursionista Guanabara — associação civil sem fins lucrativos
+  dedicada ao montanhismo, com sede na Lapa, Rio de Janeiro.
+
+lang: pt-BR
+timezone: America/Sao_Paulo
+url: ""
+baseurl: ""
+
+# Generated files land here (git-ignored); `make build` writes to _site/.
+destination: _site
+
+# Same post paths as WordPress, minus its `/index.php` front controller:
+# https://guanabara.org.br/index.php/2026/11/28/slug/ -> /2026/11/28/slug/
+permalink: /:year/:month/:day/:title/
+
+# Posts per listing page, like WordPress (7 posts → /page/2/ … /page/24/).
+# Named differently from `paginate` to stay clear of jekyll-paginate.
+posts_per_page: 7
+posts_page_path: "/page/:num/"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+
+exclude:
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - Makefile
+  - README.md
+  - templates
+  - .gitignore

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'pt-BR' }}" class="no-js" itemtype="https://schema.org/Blog" itemscope>
+  {% include head.html %}
+  {%- if page.layout == 'home' -%}
+    {%- assign body_class = 'home blog wp-custom-logo wp-embed-responsive wp-theme-kadence hfeed footer-on-bottom hide-focus-outline link-style-standard content-title-style-hide content-width-normal content-style-boxed content-vertical-padding-show non-transparent-header mobile-non-transparent-header' -%}
+  {%- elsif page.layout == 'post' -%}
+    {%- assign body_class = 'wp-singular post-template-default single single-post single-format-standard wp-custom-logo wp-embed-responsive wp-theme-kadence footer-on-bottom hide-focus-outline link-style-standard content-title-style-normal content-width-narrow content-style-boxed content-vertical-padding-show non-transparent-header mobile-non-transparent-header' -%}
+  {%- elsif page.layout == 'category' or page.layout == 'author' -%}
+    {%- assign body_class = 'archive wp-custom-logo wp-embed-responsive wp-theme-kadence hfeed footer-on-bottom hide-focus-outline link-style-standard content-title-style-above content-width-normal content-style-boxed content-vertical-padding-show non-transparent-header mobile-non-transparent-header' -%}
+  {%- else -%}
+    {%- assign body_class = 'wp-singular page-template-default page wp-custom-logo wp-embed-responsive wp-theme-kadence footer-on-bottom hide-focus-outline link-style-standard content-title-style-normal content-width-normal content-style-boxed content-vertical-padding-show non-transparent-header mobile-non-transparent-header' -%}
+  {%- endif -%}
+  <body class="{{ body_class }}">
+    <a class="skip-link screen-reader-text" href="#main">Pular para o Conteúdo</a>
+    <div class="site wp-site-blocks" id="wrapper">
+      {% include header.html %}
+      {{ content }}
+      {% include footer.html %}
+    </div>
+    {% include mobile-drawer.html %}
+    <script>
+      var kadenceConfig = {
+        screenReader: { expand: "Menu filho", expandOf: "Menu filho do", collapse: "Menu filho", collapseOf: "Menu filho do" },
+        breakPoints: { desktop: "1024", tablet: 768 },
+        scrollOffset: "0"
+      };
+    </script>
+    <script src="{{ '/assets/js/kadence-navigation.min.js' | relative_link }}" async></script>
+  </body>
+</html>

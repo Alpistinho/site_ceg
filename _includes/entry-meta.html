@@ -1,0 +1,16 @@
+{% comment %}
+  Linha "Por <autor> • <data>".
+  Parâmetro: item (um post ou uma página com `author`, `author_slug` e `date`).
+{% endcomment %}
+{%- assign entry = include.item -%}
+{%- assign author_slug = entry.author_slug | default: 'guanabara' -%}
+{%- assign author_url = '/author/' | append: author_slug | append: '/' -%}
+<div class="entry-meta entry-meta-divider-dot">
+  <span class="posted-by">
+    <span class="meta-label">Por</span>
+    <span class="author vcard"><a class="url fn n" href="{{ author_url | relative_link }}">{{ entry.author | default: 'guanabara' }}</a></span>
+  </span>
+  <span class="posted-on">
+    <time class="entry-date published" datetime="{{ entry.date | date_to_xmlschema }}">{{ entry.date | date: '%d/%m/%Y' }}</time>
+  </span>
+</div>

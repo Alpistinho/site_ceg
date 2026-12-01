@@ -1,0 +1,32 @@
+{% comment %}
+  Desktop primary menu. Mirrors the Kadence theme markup so the theme CSS
+  applies unchanged. `items` defaults to the top level of _data/navigation.yml.
+{% endcomment %}
+{% assign items = include.items | default: site.data.navigation %}
+{% for item in items %}
+  {% assign item_slug = item.title | slugify %}
+  <li class="menu-item menu-item-type-post_type menu-item-object-page{% if item.children %} menu-item-has-children{% endif %} menu-item-{{ item_slug }}">
+    <a href="{{ item.url | relative_link }}">
+      {%- if item.children -%}
+        <span class="nav-drop-title-wrap">
+          {{ item.title }}
+          <span class="dropdown-nav-toggle">
+            <span class="kadence-svg-iconset svg-baseline">
+              <svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" height="24" version="1.1" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                <title>Expandir</title>
+                <path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+              </svg>
+            </span>
+          </span>
+        </span>
+      {%- else -%}
+        {{ item.title }}
+      {%- endif -%}
+    </a>
+    {% if item.children %}
+      <ul class="sub-menu">
+        {% include nav-desktop.html items=item.children %}
+      </ul>
+    {% endif %}
+  </li>
+{% endfor %}

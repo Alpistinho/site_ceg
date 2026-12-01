@@ -1,0 +1,14 @@
+{% comment %}
+  Lista de boletins por ano, a partir de _data/boletins.yml.
+  Uso: {% include boletins.html %}
+{% endcomment %}
+<div class="galeria-boletins">
+{%- for year in site.data.boletins %}
+  <h3>{{ year.year }}</h3>
+  <div class="boletim-links">
+  {%- for issue in year.issues %}
+    <a class="boletim-link{% if issue.external %} boletim-link--external{% endif %}" href="{{ issue.url }}"{% if issue.external %} target="_blank" rel="noopener"{% endif %}>{{ issue.label }}</a>
+  {%- endfor %}
+  </div>
+{%- endfor %}
+</div>

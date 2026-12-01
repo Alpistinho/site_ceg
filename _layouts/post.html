@@ -1,0 +1,54 @@
+---
+layout: default
+---
+<main class="wrap kt-clear" id="inner-wrap" role="main">
+  <div class="content-area" id="primary">
+    <div class="content-container site-container">
+      <div class="site-main" id="main">
+        <div class="content-wrap">
+          {% if page.image_full %}
+            <div class="post-thumbnail article-post-thumbnail kadence-thumbnail-position-behind alignwide kadence-thumbnail-ratio-2-3">
+              <div class="post-thumbnail-inner">
+                <img alt="{{ page.title | escape }}" class="post-top-featured wp-post-image" height="900" src="{{ page.image_full | relative_link }}" width="1600">
+              </div>
+            </div>
+          {% endif %}
+          <article class="entry content-bg single-entry post hentry">
+            <div class="entry-content-wrap">
+              <header class="entry-header post-title title-align-inherit title-tablet-align-inherit title-mobile-align-inherit">
+                {% include entry-taxonomies.html item=page %}
+                <h1 class="entry-title">{{ page.title }}</h1>
+                {% include entry-meta.html item=page %}
+              </header>
+              <div class="entry-content single-content">
+                {{ content }}
+              </div>
+            </div>
+          </article>
+
+          <nav class="navigation post-navigation" aria-label="Navegação de posts">
+            <h2 class="screen-reader-text">Navegação de posts</h2>
+            <div class="nav-links">
+              {% if page.previous %}
+                <div class="nav-previous">
+                  <a href="{{ page.previous.url | relative_link }}" rel="prev">
+                    <span class="nav-subtitle">Anterior</span>
+                    <span class="nav-title">{{ page.previous.title }}</span>
+                  </a>
+                </div>
+              {% endif %}
+              {% if page.next %}
+                <div class="nav-next">
+                  <a href="{{ page.next.url | relative_link }}" rel="next">
+                    <span class="nav-subtitle">Próximo</span>
+                    <span class="nav-title">{{ page.next.title }}</span>
+                  </a>
+                </div>
+              {% endif %}
+            </div>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>

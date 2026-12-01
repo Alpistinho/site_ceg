@@ -1,0 +1,38 @@
+{% comment %} Card de post usado na home e nos arquivos de categoria/autor. {% endcomment %}
+<li class="entry-list-item">
+  <article class="entry content-bg loop-entry">
+    {% if post.card_image %}
+      <a aria-hidden="true" aria-label="{{ post.title | escape }}" class="post-thumbnail kadence-thumbnail-ratio-2-3" href="{{ post.url | relative_link }}" role="presentation" tabindex="-1">
+        <div class="post-thumbnail-inner">
+          <img alt="{{ post.title | escape }}" class="attachment-medium_large size-medium_large wp-post-image" height="432" loading="lazy" src="{{ post.card_image | relative_link }}" width="768">
+        </div>
+      </a>
+    {% endif %}
+    <div class="entry-content-wrap">
+      <header class="entry-header">
+        {% include entry-taxonomies.html item=post %}
+        <h2 class="entry-title"><a href="{{ post.url | relative_link }}" rel="bookmark">{{ post.title }}</a></h2>
+        {% include entry-meta.html item=post %}
+      </header>
+      <div class="entry-summary">
+        <p>{{ post.excerpt | strip_html }}</p>
+      </div>
+      <footer class="entry-footer">
+        <div class="entry-actions">
+          <p class="more-link-wrap">
+            <a class="post-more-link" href="{{ post.url | relative_link }}">
+              Ler mais
+              <span class="screen-reader-text">{{ post.title }}</span>
+              <span class="kadence-svg-iconset svg-baseline">
+                <svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-right-alt-svg" fill="currentColor" height="28" version="1.1" viewBox="0 0 27 28" width="27" xmlns="http://www.w3.org/2000/svg">
+                  <title>Continuar</title>
+                  <path d="M27 13.953c0 0.141-0.063 0.281-0.156 0.375l-6 5.531c-0.156 0.141-0.359 0.172-0.547 0.094-0.172-0.078-0.297-0.25-0.297-0.453v-3.5h-19.5c-0.281 0-0.5-0.219-0.5-0.5v-3c0-0.281 0.219-0.5 0.5-0.5h19.5v-3.5c0-0.203 0.109-0.375 0.297-0.453s0.391-0.047 0.547 0.078l6 5.469c0.094 0.094 0.156 0.219 0.156 0.359v0z"></path>
+                </svg>
+              </span>
+            </a>
+          </p>
+        </div>
+      </footer>
+    </div>
+  </article>
+</li>

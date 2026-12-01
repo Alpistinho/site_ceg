@@ -1,0 +1,18 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <title>{% if page.title %}{{ page.title }} &#8211; {{ site.title }}{% else %}{{ site.title }} &#8211; {{ site.tagline }}{% endif %}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 }}">
+  <link rel="icon" href="{{ '/assets/img/logo.gif' | relative_link }}">
+
+  <script>document.documentElement.classList.remove('no-js');</script>
+
+  <link rel="stylesheet" href="{{ '/assets/css/wp-blocks.css' | relative_link }}">
+  <link rel="stylesheet" href="{{ '/assets/css/wp-global-styles.css' | relative_link }}">
+  <link rel="stylesheet" href="{{ '/assets/css/kadence-global.min.css' | relative_link }}">
+  <link rel="stylesheet" href="{{ '/assets/css/kadence-custom.css' | relative_link }}">
+  <link rel="stylesheet" href="{{ '/assets/css/kadence-header.min.css' | relative_link }}">
+  <link rel="stylesheet" href="{{ '/assets/css/kadence-content.min.css' | relative_link }}">
+  <link rel="stylesheet" href="{{ '/assets/css/kadence-footer.min.css' | relative_link }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_link }}">
+</head>

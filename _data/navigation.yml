@@ -1,0 +1,50 @@
+# Primary menu, mirrored from the WordPress site.
+- title: O Clube
+  url: /o-clube/
+  children:
+  - title: Estatuto
+    url: /o-clube/estatuto/
+  - title: Corpo Técnico
+    url: /o-clube/corpo-tecnico/
+  - title: História
+    url: /o-clube/historia/
+    children:
+    - title: Hino do Centro Excursionista Guanabara
+      url: /o-clube/hino-do-centro-excursionista-guanabara/
+    - title: Você sabia que o CEG já foi o Jiló?
+      url: /o-clube/voce-sabia-que-o-ceg-ja-foi-o-jilo/
+    - title: Porque “A Natureza é o Nosso Guia”
+      url: /o-clube/porque-a-natureza-e-o-nosso-guia/
+    - title: Primeiro Símbolo
+      url: /simbolo/
+  - title: Aniversariantes
+    url: /o-clube/aniversariantes/
+  - title: Localização
+    url: /localizacao/
+  - title: Links Úteis
+    url: /links-uteis/
+- title: Eventos
+  url: /pranchetas/
+  children:
+  - title: Pranchetas
+    url: /pranchetas/
+  - title: Festa de 60 Anos do CEG
+    url: /festa-de-60-anos-do-ceg/
+  - title: SoCI – 2019
+    url: /soci-2019/
+  - title: SoCI 2020 – 15 Anos
+    url: /soci-2020-15-anos/
+  - title: ATM 2019
+    url: /atm-2019/
+- title: Boletins
+  url: /boletins/
+- title: Músicas
+  url: /musicas/
+- title: Agenda
+  url: /agenda/
+- title: Relatos
+  url: /relatos/
+- title: Fotos
+  url: /o-clube/fotos/
+- title: Associe-se
+  url: /associe-se/
